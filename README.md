@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Hello and welcome to WikiProj
 
 My goal is to provide a vast resource for curious programmers about anything computer science.
@@ -39,7 +38,3 @@ you probably never once heard of.
 
 Author:
 GitBetterKid
-=======
-# ProjWiki
-This is an OpenSource project designed to allow curious Programmers to see the architectures of everything Computer Science. With A little kick
->>>>>>> d7e6df92c95f570b6789c3f1eae0da603429f012
